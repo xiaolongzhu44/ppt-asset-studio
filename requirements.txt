@@ -1,0 +1,4 @@
+pywebview>=6.2.1
+pillow>=11.2.1
+pywin32>=310
+pytest>=9.2.0
